@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:radial-gradient(black, white);
+}
+.container{
+    background: #fff;
+    /* background:radial-gradient(white, black); */
+    width:80%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap:1.2rem;
+    
+    
+}
+
+.date{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+#principle-amount{
+    padding:10px;
+    width:75%;
+}
+#start-date{
+     padding:10px;
+    width:75%;
+}
+
+#end-date{
+     padding:10px;
+    width:75%;
+}
+
+#prorata-start-date{
+     padding:10px;
+    width:75%;
+}
+
+.button-container{
+    display: flex;
+    justify-content: space-evenly;
+}
+#calculate-btn{
+    padding:10px 20px;
+    border:none;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+#reset-btn{
+    padding:10px 20px;
+    border:none;
+    background-color: #f44336;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
