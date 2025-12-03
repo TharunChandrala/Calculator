@@ -31,8 +31,8 @@ document.addEventListener('DOMContentLoaded', function() {
             resultDiv.style.color = 'red';
             return;
         }
-        const perDayAmount = amount / totalDifference;
-        const proratedAmount = perDayAmount * prorateDifference;
+        const perDayAmount = amount / (totalDifference+1);
+        const proratedAmount = perDayAmount * (prorateDifference+1);
         resultDiv.textContent = `Prorated Amount: ${proratedAmount.toFixed(2)}`;
         resultDiv.style.color = 'black';
     });
@@ -45,3 +45,4 @@ document.addEventListener('DOMContentLoaded', function() {
         resultDiv.textContent = '';
     });
 });
+
